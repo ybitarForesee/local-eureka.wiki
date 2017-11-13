@@ -13,8 +13,13 @@ application.yml
 
 
 eureka:
+
   instance:
+
     Appname:${yourAppName} 
+
   client:
+
     serviceUrl:
+
       defaultZone: http://localhost:8761/eureka/
