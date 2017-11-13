@@ -1,7 +1,9 @@
 **Service Registery**
 
 
-url for the service registry should be http://localhost:8761/
+url for the service registry: 
+
+http://localhost:8761/
 
 
 
