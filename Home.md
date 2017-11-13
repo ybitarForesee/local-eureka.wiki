@@ -11,7 +11,8 @@ url for the service registry should be http://localhost:8761/
 application.yml
 
  
-```eureka:
+```
+  eureka:
     instance:
       Appname:${yourAppName} 
     client:
